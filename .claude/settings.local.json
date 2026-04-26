@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/*.txt /c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/*.env /c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/.env*)",
+      "Bash(curl:*)",
+      "Bash(/c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/venv/bin/python:*)",
+      "Bash(./venv/bin/python -m uvicorn main:app --port 8000)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(echo \"Server PID: $!\")",
+      "Bash(echo \"EXIT: $?\")",
+      "Bash(./venv/bin/python -c \"import uvicorn; print\\('uvicorn OK'\\)\")",
+      "Bash(\"/c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/venv/bin/python3.12\" -c \"print\\('hello'\\)\")",
+      "Bash(echo \"exit: $?\")",
+      "Bash(\"/c/Users/touti/OneDrive/Desktop/Chibh-end-ania/PFE_BACKENDT/venv/bin/python3.12\" -c \"import sys; sys.stdout.write\\('hello\\\\n'\\); sys.stdout.flush\\(\\)\")",
+      "Bash(python -c \"print\\('hello'\\)\")",
+      "Bash(python:*)",
+      "Read(//usr/bin/**)",
+      "Bash(/usr/bin/python3.12 --version)",
+      "Bash(ls:*)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(psql:*)",
+      "Bash(PGPASSWORD=Dounia65 psql -U postgres -h localhost -c \"SELECT version\\(\\);\")",
+      "Bash(PGPASSWORD=Dounia65 psql -U postgres -h 127.0.0.1 -c \"SELECT version\\(\\);\")",
+      "Bash(netstat -ano)"
+    ]
+  }
+}
