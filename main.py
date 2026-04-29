@@ -6,12 +6,12 @@ sys.path.append(os.path.dirname(os.path.abspath(__file__)))
 from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from app.routers import auth, diagnostics, admin
+from app.routers import auth, diagnostics, admin, patients
+from app.routers.pc import reports
 from app.database.session import engine, Base, SessionLocal
 from app.core.security import hash_password
 from app.models.user import User, Role
 from app.models.patient import Patient, Analyse  # noqa: F401
-from app.routers import reports, patients
 
 
 @asynccontextmanager

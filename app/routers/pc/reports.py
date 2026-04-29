@@ -6,7 +6,7 @@ from fastapi.responses import FileResponse
 from app.core.dependencies import get_current_user
 from app.models.user import User
 from app.schemas.report import ReportRequest
-from app.services.pdf_service import generer_pdf_patient
+from app.services.pc.pdf_service import generer_pdf_patient
 
 router = APIRouter(prefix="/reports", tags=["Rapports PDF"])
 
